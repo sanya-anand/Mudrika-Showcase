@@ -4,7 +4,7 @@
 
 Mudrika is an AI-powered accessibility application that translates spoken or uploaded audio/video into sign language animations performed by a 3D avatar. The system combines offline speech recognition, NLP-based grammar conversion, emotion detection, and avatar animation to provide more natural and expressive communication for people with hearing impairments.
 
-> Developed by B.Tech CSE students at Banasthali Vidyapith with the goal of improving communication between the hearing-impaired community and the general population.
+> Developed by a team of B.Tech Computer Science & Engineering students at Banasthali Vidyapith to improve communication accessibility through AI-powered sign language translation.
 
 ---
 
@@ -77,16 +77,11 @@ Mic / Uploaded Audio
  Sign Lookup (db/dao.py → database/sign.db)  → animation names
         │
         ▼
- Structured Translation Output { text, tokens, actions, emotion }
+ Translation Output {Text + Sign Tokens + Emotion}
         │
         ▼
  React Frontend → Avatar3D.jsx (Three.js) plays animation queue
 ```
-
-**Backend:** Flask, Flask-CORS, Vosk, Librosa, NumPy, SoundFile
-**Frontend:** React 19, `@react-three/fiber`, `@react-three/drei`, Three.js
-**Database:** SQLite (`database/sign.db`)
-
 ---
 
 ## 📁 Project Structure
@@ -102,46 +97,24 @@ Mudrika/
 ```
 ---
 
-## 🚀 Getting Started
+## 💡 Key Contributions
 
-### Prerequisites
+- Designed and implemented an end-to-end speech-to-sign language translation pipeline.
+- Developed a rule-based NLP module for sign-language-friendly sentence transformation.
+- Integrated offline speech recognition using Vosk.
+- Combined text- and audio-based emotion detection for expressive avatar rendering.
+- Built a React + Three.js interface to animate a 3D avatar based on generated sign sequences.
 
-- Python 3.10+ (the included Vosk model was tested against 3.10/3.13)
-- Node.js + npm
-- A working microphone (for live recording mode)
+---
 
-### 1. Backend setup
+## ⚙️ Engineering Challenges
 
-```bash
-cd backend
-python -m venv venv
-source venv/bin/activate      # on Windows: venv\Scripts\activate
-pip install -r requirements.txt
-```
+- Translating spoken English into sign-language-friendly sentence structures.
+- Synchronizing avatar animations with generated sign tokens.
+- Combining text and audio emotion predictions into a unified output.
+- Handling unknown vocabulary through fingerspelling.
+- Designing an extensible sign lookup database for scalable vocabulary expansion.
 
-Set up the sign database (run once from the project root):
-
-```bash
-python database/db_setup.py
-python database/insert_signs.py
-```
-
-Run the Flask server:
-
-```bash
-cd backend
-python app.py
-```
-
-### 2. Frontend setup
-
-```bash
-cd frontend
-npm install
-npm start
-```
-
-Ensure that both the frontend and backend are running before using the application.
 ---
 
 ## 🚀 Future Scope
@@ -151,12 +124,6 @@ Ensure that both the frontend and backend are running before using the applicati
 - Improve continuous sentence-level signing.
 - Deploy on mobile platforms.
 - Integrate real-time webcam support.
-
----
-
-## 🧩 Adding New Signs
-
-New signs can be added by updating the SQLite sign database and corresponding avatar animations.
 
 ---
 
@@ -174,14 +141,6 @@ Banasthali Vidyapith
 
 ---
 
-## 📄 License
-
-This repository is shared for educational and portfolio purposes.
-
-All rights to the source code and project assets remain with the authors unless otherwise stated. Please contact the authors before reusing or redistributing substantial portions of this project.
-
----
-
 ## 📚 Research Status
 
-Mudrika is an ongoing academic project. This repository showcases the public implementation and system architecture for educational and portfolio purposes. Certain research assets and experimental resources have been omitted while publication and intellectual property activities are under consideration.
+Mudrika is an ongoing academic project. This repository presents a public showcase of the system architecture and implementation. Certain research assets and experimental components have been intentionally omitted while publication and intellectual property activities are under consideration.
