@@ -1,0 +1,667 @@
+
+/*3rd
+/* 🌙 MUDRIKA Dark Theme UI */
+
+/* GLOBAL SETTINGS */
+/* REMOVE STRAY ARROWS / OVERFLOW ISSUES */
+* {
+  font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+.app.light {
+  --primary: #4ed1c5;
+  --text-main: #0f172a;
+  --text-secondary: #475569;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body, html, .app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #0f172a; /* Deep navy background */
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+}
+h1, h2, h3, .system-left h3, .home-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+
+
+/* 💠 HOME PAGE */
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 100px;
+  height: 100vh;
+}
+
+.home-left {
+  flex: 1;
+}
+
+.home-title {
+  font-size: 64px;
+  font-weight: 800;
+  color: #4ed1c5; /* Teal color */
+  margin-bottom: 20px;
+}
+
+.home-subtitle {
+  font-size: 20px;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.home-button {
+  background-color: #4ed1c5;
+  color: #0f172a;
+  padding: 14px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-button:hover {
+  background-color: #38b2ac;
+  transform: translateY(-2px);
+}
+
+.home-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.home-avatar {
+  width: 380px;
+  border-radius: 20px;
+  filter: drop-shadow(0 0 20px rgba(78, 209, 197, 0.2));
+}
+
+/* 💻 SYSTEM PAGE */
+.system-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+/* 
+/* HEADER BAR 
+.system-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  background-color: #1e293b; /* dark bar 
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+}
+
+.system-logo {
+  color: #4ed1c5;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.system-nav a {
+  margin-left: 30px;
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.system-nav a:hover {
+  color: #4ed1c5;
+} */
+
+/* HEADER BAR */
+.system-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background-color: #1e293b;
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.system-logo {
+  color: #4ed1c5;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* 💎 NAVIGATION LINKS */
+.system-nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.system-nav span {
+  color: #cbd5e1;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* teal underline animation */
+.system-nav span::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: #4ed1c5;
+  transition: width 0.3s;
+}
+
+.system-nav span:hover::after {
+  width: 100%;
+}
+
+.system-nav span:hover {
+  color: #4ed1c5;
+  transform: translateY(-1px);
+}
+
+/* 🌗 THEME TOGGLE stays at far right */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 40px;
+  color: #cbd5e1;
+}
+
+/* MAIN CONTENT */
+.system-content {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  padding: 50px 100px;
+}
+
+/* LEFT PANEL */
+.system-left {
+  background-color: #1e293b;
+  border-radius: 16px;
+  padding: 30px;
+  width: 320px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.system-left h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.mode-dropdown {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  background-color: #334155;
+  color: #ffffff;
+  outline: none;
+}
+
+.mode-dropdown:hover {
+  background-color: #475569;
+}
+
+
+/* 🎛️ CONTROL BUTTONS (Perfectly Centered Text) */
+
+button, select {
+  font-family: 'Inter', sans-serif;
+}
+
+.control-btn {
+  background-color: #273549;
+  color: #ffffff;
+  border: 1px solid #4ed1c5;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 14px 30px;
+  margin: 10px 10px 0 0;
+  width: 160px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.2;
+  letter-spacing: 0.3px;
+  height: 48px; /* fixes vertical alignment */
+  min-width: 140px; /* keeps them balanced */
+  transition: all 0.25s ease-in-out;
+}
+
+/* ✨ Hover */
+.control-btn:hover {
+  background-color: #4ed1c5;
+  color: #0f172a;
+  transform: translateY(-2px);
+  box-shadow: 0 0 12px rgba(78, 209, 197, 0.4);
+}
+
+/* When clicked */
+.control-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 0 5px rgba(78, 209, 197, 0.4);
+}
+
+/* 🎙️ Optional: Mic buttons have soft red border */
+.mic-controls .control-btn {
+  border: 1px solid #ff7676;
+}
+
+.mic-controls .control-btn:hover {
+  background-color: #ff7676;
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(255, 118, 118, 0.4);
+}
+
+
+/* File Upload Section */
+
+.file-upload input[type="file"] {
+  font-family: 'Inter', sans-serif;
+  background-color: #334155;
+  padding: 10px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  width: 100%;
+  margin-bottom: 10px;
+  border: none;
+}
+
+/* RIGHT PANEL */
+.system-right {
+  background-color: #1e293b;
+  border-radius: 16px;
+  width: 550px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.system-avatar {
+  width: 280px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* 🌗 THEME TOGGLE SWITCH */
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cbd5e1;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #475569;
+  transition: 0.3s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+input:checked + .slider {
+  background-color: #4ed1c5;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* 🌗 LIGHT THEME */
+/* 🌿 LIGHT MODE (FINAL POLISHED) */
+
+.app.light {
+  background-color: #f8fafc; /* soft warm background */
+  color: #1e293b;
+}
+
+/* 🧊 Cards (Left + Right Panels) */
+.app.light .system-left,
+.app.light .system-right {
+  background-color: #dcdbd9; /* off-white (not harsh) */
+  color: #64748b;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  backdrop-filter: blur(4px);
+}
+
+/* 🔝 Header */
+.app.light .system-header {
+  background-color: #f9fbfc;
+  box-shadow: 0px 2px 12px rgba(0,0,0,0.05);
+}
+
+/* 🔗 Navbar */
+.app.light .system-nav span {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.app.light .system-nav span:hover {
+  color: #4ed1c5;
+}
+
+/* 🧠 Headings */
+.app.light .system-left h3 {
+  color: #1e293b;
+}
+
+/* 🏷 Labels */
+.app.light label {
+  color: #1e293b;
+}
+
+/* 🎛 Inputs (Dropdown + File) */
+.app.light .mode-dropdown,
+.app.light input[type="file"] {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+/* 🎛 Buttons */
+.app.light .control-btn {
+  background-color: #f1f5f9;
+  color: #1e293b;
+  border: 1px solid #64748b;
+  transition: all 0.25s ease;
+}
+
+.app.light .control-btn:hover {
+  background-color: #4ed1c5;
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 12px rgba(78, 209, 197, 0.25);
+}
+
+/* 📄 Placeholder Text */
+.app.light .system-right p {
+  color: #94a3b8;
+}
+
+/* 🎵 Audio Player Fix (blend better) */
+.app.light audio {
+  filter: brightness(0.95);
+}
+
+/* 🌗 Toggle Text */
+.app.light .theme-toggle {
+  color: #64748b;
+}
+/* ℹ️ INFO PAGES (About / Contact) */
+.info-page {
+  text-align: center;
+  padding: 100px 150px;
+  line-height: 1.8;
+}
+
+.info-page h1 {
+  color: #4ed1c5;
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.info-page p {
+  color: #cbd5e1;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.info-page a {
+  color: #4ed1c5;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.info-page ul {
+  list-style: none;
+  padding: 0;
+  color: #cbd5e1;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* 📄 INFO PAGES (About / Contact) */
+.app.light .info-page {
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+/* Heading */
+.app.light .info-page h1 {
+  color: #0f172a;
+}
+
+/* Paragraph text (THIS IS YOUR MAIN ISSUE) */
+.app.light .info-page p {
+  color: #475569; /* darker = readable */
+  opacity: 1;     /* remove faded look */
+}
+
+/* Links */
+.app.light .info-page a {
+  color: #4ed1c5;
+}
+
+/* Lists */
+.app.light .info-page ul {
+  color: #475569;
+}
+
+.app.light .info-page h1 span {
+  background-color: #e2e8f0; /* instead of dark box */
+  color: #0f172a;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+/* 🎬 CINEMATIC BOLLYWOOD × NETFLIX SPLASH */
+
+.cinematic-splash {
+  height: 100vh;
+  width: 100vw;
+  background: radial-gradient(circle at center, #0f172a 0%, #000 70%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* subtle moving shadow/light */
+.cinematic-bg {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(78, 209, 197, 0.08),
+    transparent 60%
+  );
+  animation: bgMove 12s linear infinite;
+}
+
+@keyframes bgMove {
+  from {
+    transform: translate(-20%, -20%);
+  }
+  to {
+    transform: translate(20%, 20%);
+  }
+}
+
+/* TITLE */
+.cinematic-title {
+  display: flex;
+  gap: 10px;
+  font-size: 72px;
+  font-weight: 800;
+  letter-spacing: 8px;
+  color: #4ed1c5;
+  z-index: 2;
+  position: relative;
+}
+
+/* LETTER ANIMATION */
+.cinematic-title span {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: letterEnter 1s ease forwards;
+}
+
+/* Dramatic stagger (Bollywood pacing) */
+.cinematic-title span:nth-child(1) { animation-delay: 0.3s; }
+.cinematic-title span:nth-child(2) { animation-delay: 0.6s; }
+.cinematic-title span:nth-child(3) { animation-delay: 0.9s; }
+.cinematic-title span:nth-child(4) { animation-delay: 1.2s; }
+.cinematic-title span:nth-child(5) { animation-delay: 1.5s; }
+.cinematic-title span:nth-child(6) { animation-delay: 1.8s; }
+.cinematic-title span:nth-child(7) { animation-delay: 2.1s; }
+
+@keyframes letterEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* CINEMATIC LIGHT SWEEP */
+.cinematic-title::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 150%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.35),
+    transparent
+  );
+  animation: lightSweep 2.2s ease forwards;
+  animation-delay: 2.6s;
+}
+
+@keyframes lightSweep {
+  to {
+    left: 150%;
+  }
+}
+
+/* SMALL VIDEO FRAME UNDER SYSTEM VOICE */
+.system-video-frame {
+  width: 100%;
+  height: 160px;
+  background-color: #000;
+  border-radius: 12px;
+  margin-top: 12px;
+  overflow: hidden;
+}
+
+.system-video-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.system-audio-frame {
+  margin-top: 12px;
+}
+
+.avatar-3d-wrapper {
+  width: 100%;
+  height: 500px;
+}
+
+.home-avatar-3d {
+  width: 500px;
+  height: 550px;
+}
+
+audio {
+  width: 100%;
+  max-width: 100%;
+}

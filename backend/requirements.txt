@@ -1,0 +1,7 @@
+flask
+flask-cors
+vosk
+librosa
+numpy
+soundfile
+pyaudio
