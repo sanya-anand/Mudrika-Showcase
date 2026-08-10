@@ -45,6 +45,125 @@ Mudrika is an AI-powered accessibility application that translates spoken or upl
 
 ---
 
+## 🖥️ Application Preview
+
+### Home Page
+
+<p align="center">
+  <img src="screenshots/home.png" width="90%">
+</p>
+
+### About Us
+
+<p align="center">
+  <img src="screenshots/about.png" width="90%">
+</p>
+
+### System Interface
+
+<p align="center">
+  <img src="screenshots/system.png" width="90%">
+</p>
+
+### Input Modes
+
+<p align="center">
+  <img src="screenshots/input_modes.png" width="90%">
+</p>
+
+### Microphone Input
+
+<p align="center">
+  <img src="screenshots/mic_input.png" width="90%">
+</p>
+
+### Audio / Video Input
+
+<p align="center">
+  <img src="screenshots/system_input.png" width="90%">
+</p>
+
+### 3D Avatar Output
+
+<p align="center">
+  <img src="screenshots/avatar_output.png" width="90%">
+</p>
+
+### Contact Us
+
+<p align="center">
+  <img src="screenshots/contact.png" width="90%">
+</p>
+
+---
+
+## 🧠 System Architecture
+
+### Complete System Architecture
+
+<p align="center">
+  <img src="screenshots/architecture.jpeg" width="90%">
+</p>
+
+### NLP Pipeline
+
+<p align="center">
+  <img src="screenshots/nlp_pipeline.jpeg" width="90%">
+</p>
+
+### Emotion Detection & Fusion
+
+<p align="center">
+  <img src="screenshots/emotion_module.jpeg" width="90%">
+</p>
+
+### Sign Language Generation & Avatar Pipeline
+
+<p align="center">
+  <img src="screenshots/avatar_pipeline.jpeg" width="90%">
+</p>
+
+---
+
+## 🎭 Emotion-Aware Avatar
+
+Mudrika adapts the avatar's facial expression according to the detected emotion.
+
+<p align="center">
+  <img src="screenshots/happy.jpeg" width="23%">
+  <img src="screenshots/sad.jpeg" width="23%">
+  <img src="screenshots/angry.jpeg" width="23%">
+  <img src="screenshots/excited.jpeg" width="23%">
+</p>
+
+<p align="center">
+  <b>Happy</b>&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Sad</b>&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Angry</b>&nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Excited</b>
+</p>
+
+---
+
+## 😊 Facial Animation
+
+Mudrika uses facial morph targets / shape keys to control individual facial components.
+
+<p align="center">
+  <img src="screenshots/brow_inner_up.jpeg" width="23%">
+  <img src="screenshots/brow_left_down.jpeg" width="23%">
+  <img src="screenshots/brow_right_down.jpeg" width="23%">
+  <img src="screenshots/eyes_wide.jpeg" width="23%">
+</p>
+
+<p align="center">
+  <img src="screenshots/mouth_frown.jpeg" width="23%">
+  <img src="screenshots/mouth_open.jpeg" width="23%">
+  <img src="screenshots/mouth_smile.jpeg" width="23%">
+</p>
+
+---
+
 ## 🎯 Problem Statement
 
 Communication between people who rely on sign language and those who do not often requires a human interpreter. Mudrika aims to bridge this gap by automatically translating spoken language into sign language while preserving the speaker's emotional expression through an animated avatar.
